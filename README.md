@@ -53,3 +53,11 @@ Open `notebooks/olist_eda_and_rfm.ipynb` from the repository root or `notebooks/
 ## Data source
 
 Olist, *Brazilian E-Commerce Public Dataset by Olist*, Kaggle: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+## Tableau Dashboards
+
+### 1. E-commerce Performance Overview
+![Overview Dashboard](images/Olist%20Overview%20Dashboard.png)
+
+### 2. Customer Segmentation & RFM
+![Customer Segmentation Dashboard](images/Customer%20Segmentation%20Dashboard.png)
